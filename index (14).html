@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Послідовності: радянська Україна 1921–1938</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8F9FA;--card:#fff;--ink:#0B1020;--text:#5E6A7D;--muted:#8A94A6;--border:#EDEFF3;--primary:#F25944;--deep:#D93F2B;--soft:rgba(242,89,68,.10);--pale:#FFF1EE;
+--ok:#0E8A34;--ok-soft:#E3F7EA;--bad:#B3122E;--bad-soft:#FBE3E7;--p1:#E39B00;--p2:#F25944;--p3:#7B61FF;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Montserrat",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 48px}
+.wrap.wide{max-width:1120px}
+@media (min-width:1024px){.wrap{padding:28px 24px 56px}}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hidden{display:none!important}
+b.r{color:var(--primary)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:28px;padding:26px 22px 28px;color:#fff;background:radial-gradient(120% 100% at 0% 0%,#FF8A72 0%,#F25944 42%,#D93F2B 100%);display:grid;gap:24px;box-shadow:0 24px 50px -26px rgba(217,63,43,.7)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero>*{position:relative}
+@media (min-width:860px){.hero{grid-template-columns:1.05fr 1fr;padding:48px;align-items:center}}
+.logo{line-height:0;margin-bottom:24px}.logo svg{height:30px;width:auto}
+@media (min-width:860px){.logo svg{height:36px}}
+.hero h1{font-size:clamp(2.2rem,5.6vw,3.7rem);line-height:1.03;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.hero .desc{font-weight:500;line-height:1.5;max-width:46ch;margin:0 0 22px}
+.chip{display:inline-block;background:#fff;color:var(--deep);font-weight:800;border-radius:10px;padding:6px 12px;transform:rotate(-2deg);margin-bottom:16px;font-size:.95rem}
+.start{display:block;width:100%;max-width:360px;border:none;border-radius:100px;background:#fff;color:var(--deep);font-weight:800;font-size:1.08rem;padding:17px;box-shadow:0 12px 24px -12px rgba(0,0,0,.4);margin-bottom:10px}
+.ghostw{display:block;width:100%;max-width:360px;border:1.5px solid rgba(255,255,255,.7);background:rgba(255,255,255,.1);color:#fff;border-radius:100px;font-weight:700;padding:13px;margin-bottom:10px}
+.start:focus-visible,.ghostw:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.rec{font-weight:700;font-size:.9rem;margin-top:6px}.rec:empty{display:none}
+.pers{display:grid;gap:10px}
+.per{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:18px;padding:12px 14px}
+.per .y{flex:none;background:#fff;color:var(--deep);border-radius:12px;font-weight:800;font-size:.78rem;line-height:1.15;padding:7px 8px;text-align:center;min-width:52px}
+.per b{display:block;font-size:1rem}.per small{opacity:.92;font-weight:500;font-size:.84rem}
+.rules{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:18px;padding:14px 16px;margin:0;list-style:none;display:grid;gap:8px;font-size:.88rem;font-weight:500;line-height:1.4}
+.rules li{display:flex;gap:10px}.rules span{flex:none;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--deep);font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center}
+/* screens */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;min-height:44px}
+.back{background:none;border:none;color:var(--text);font-weight:700;padding:10px 0}
+.pts{background:var(--card);border:1px solid var(--border);border-radius:100px;padding:8px 14px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pts small{color:var(--muted);font-weight:600}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:20px;line-height:1.5}
+h2.t{font-size:1.6rem;font-weight:800;margin:4px 0 6px;letter-spacing:-.01em}
+.note{color:var(--text);font-size:.9rem;line-height:1.45;margin:0 2px 14px;font-weight:500}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.seg button{border:1.5px solid var(--border);background:var(--card);border-radius:100px;padding:9px 14px;font-weight:700;font-size:.86rem}
+.seg button[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:#fff}
+.tag{display:inline-block;background:var(--soft);color:var(--primary);font-weight:800;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;border-radius:100px;padding:5px 11px;margin-bottom:10px}
+.qh{font-weight:800;font-size:1.12rem;margin:0 0 4px}
+.qs{color:var(--text);font-size:.86rem;font-weight:600;margin:0 0 14px}
+.ev{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:2px solid var(--border);border-radius:18px;padding:12px 14px;margin-bottom:10px;min-height:60px;transition:border-color .12s,background .12s}
+.ev:hover{border-color:#F7B3A9}
+.ev .l{flex:none;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--primary);font-weight:800;display:flex;align-items:center;justify-content:center}
+.ev .tx{flex:1;font-weight:600;line-height:1.35}
+.ev .n{flex:none;width:38px;height:38px;border-radius:12px;border:2px dashed #D5DAE3;color:var(--muted);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.ev.on{border-color:var(--primary);background:var(--pale)}
+.ev.on .n{border:none;background:var(--primary);color:#fff}
+.ev .hint{display:block;font-size:.78rem;font-weight:700;margin-top:4px}
+.ev .dt{display:block;font-size:.84rem;font-weight:800;margin-top:4px}
+.ev.good{border-color:var(--ok);background:var(--ok-soft)}.ev.good .n{background:var(--ok);color:#fff;border:none}
+.ev.wrong{border-color:var(--bad);background:var(--bad-soft)}.ev.wrong .n{background:var(--bad);color:#fff;border:none}
+.ev:disabled{cursor:default}
+.c1{color:#9A6A00}.c2{color:var(--deep)}.c3{color:#5B42D6}
+.btn{display:block;width:100%;border:none;border-radius:100px;padding:15px;font-weight:800;font-size:1.04rem;margin-top:12px;background:var(--primary);color:#fff}
+.btn.ghost{background:var(--soft);color:var(--primary)}
+.btn:disabled{opacity:.4;cursor:default}
+.acts{display:flex;gap:10px}.acts .btn{flex:1}
+.res{border-radius:18px;padding:14px 16px;margin-top:12px;font-weight:600;line-height:1.45}
+.res.ok{background:var(--ok-soft)}.res.bad{background:var(--bad-soft)}
+.res ol{margin:8px 0 0;padding-left:22px}.res li{margin:3px 0}
+.ans{font-weight:800}
+.lf{background:var(--pale);border-radius:16px;padding:12px 14px;margin-top:10px;font-size:.9rem;line-height:1.45;font-weight:500}
+.lf b{color:var(--deep)}
+.big{font-size:3.4rem;font-weight:800;color:var(--primary);line-height:1;margin:6px 0}.big small{font-size:1.4rem;color:var(--muted)}
+.bar{height:8px;background:var(--soft);border-radius:100px;overflow:hidden;margin:0 0 14px}.bar div{height:100%;background:var(--primary);border-radius:100px;transition:width .3s}
+/* pairs */
+.pair{display:grid;gap:10px}
+@media (min-width:640px){.pair{grid-template-columns:1fr 1fr}}
+.pc{background:var(--card);border:2px solid var(--border);border-radius:20px;padding:20px 16px;text-align:center;font-weight:700;font-size:1.05rem;line-height:1.35;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.pc:hover{border-color:#F7B3A9}.pc .dt{font-size:.9rem;font-weight:800}
+.pc.good{border-color:var(--ok);background:var(--ok-soft)}.pc.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.pc:disabled{cursor:default}
+.fb{min-height:1.5em;text-align:center;font-weight:700;margin:12px 0 0}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+/* cheat */
+.cgrid{display:grid;gap:14px}
+@media (min-width:900px){.cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pcard{background:var(--card);border:1px solid var(--border);border-radius:24px;overflow:hidden}
+.pcard header{padding:16px 18px;color:#fff}
+.pcard header small{display:block;font-weight:800;font-size:.8rem;opacity:.9;letter-spacing:.04em}
+.pcard header b{font-size:1.25rem;line-height:1.15;display:block;margin-top:2px}
+.h1c{background:linear-gradient(135deg,#F2A93B,#E39B00)}.h2c{background:linear-gradient(135deg,#FF7A63,#D93F2B)}.h3c{background:linear-gradient(135deg,#9A86FF,#6A4FE8)}
+.tl{list-style:none;margin:0;padding:8px 18px 14px}
+.tl li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:.9rem;line-height:1.35;font-weight:500}
+.tl li:last-child{border:none}
+.tl .d{font-weight:800;color:var(--deep);font-size:.84rem}
+.cm{margin:14px 0 0;display:grid;gap:12px}
+@media (min-width:900px){.cm{grid-template-columns:1fr 1fr}}
+.cm .panel h3{margin:0 0 8px;font-size:1.1rem}
+.cm ul{margin:0;padding-left:20px;line-height:1.5;font-size:.92rem;font-weight:500}
+.cm li{margin:4px 0}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:700;font-size:.86rem}
+.chain span{background:var(--pale);color:var(--deep);border-radius:100px;padding:5px 11px}
+.chain i{font-style:normal;color:var(--muted)}
+.review{margin-top:14px;display:grid;gap:10px}
+.review .panel{padding:14px 16px;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap wide" id="app">
+
+<!-- HOME -->
+<section id="home">
+  <div class="hero">
+    <div>
+      <div class="logo" aria-label="znohub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 193" aria-hidden="true"><path fill="#FFFFFF" d="M591.8 189.4C573.3 185.0 558.1 170.7 551.3 151.5L548.5 143.5L548.2 99.2L547.9 55.0L564.7 55.2L581.5 55.5L582.0 97.5C582.5 138.2 582.6 139.6 584.7 143.6C587.5 148.8 593.7 154.4 598.6 156.1C611.7 160.5 624.1 154.5 630.6 140.5C633.0 135.5 633.0 135.3 633.0 95.2L633.0 55.0L650.0 55.0L667.0 55.0L667.0 122.0L667.0 189.0L663.1 189.0C659.3 189.0 658.9 188.7 653.8 181.5C650.9 177.4 648.1 174.0 647.7 174.0C647.3 174.0 644.6 175.8 641.8 178.1C635.6 183.0 627.5 187.2 620.1 189.4C613.4 191.4 599.8 191.4 591.8 189.4ZM744.5 190.0C720.1 185.1 699.5 164.9 693.0 139.5C691.1 132.1 691.0 128.5 691.0 66.8L691.0 2.0L708.0 2.0L725.0 2.0L725.0 33.1L725.0 64.2L729.6 60.1C738.3 52.4 753.3 48.8 767.6 50.8C795.5 54.9 817.2 74.2 824.7 102.0C827.1 111.0 827.1 131.9 824.6 141.0C818.2 164.4 799.3 183.2 776.4 189.0C768.3 191.1 752.4 191.6 744.5 190.0ZM30.1 139.4C45.4 112.1 58.0 89.6 58.0 89.4C58.0 89.2 45.4 89.0 30.0 89.0L2.0 89.0L2.0 72.0L2.0 55.0L57.5 55.0C88.0 55.0 113.0 55.2 113.0 55.4C113.0 55.6 100.4 78.1 85.1 105.4L57.2 155.0L85.1 155.0L113.0 155.0L113.0 172.0L113.0 189.0L57.6 189.0L2.2 189.0L30.1 139.4ZM133.0 122.0L133.0 55.0L136.9 55.0C140.4 55.0 141.3 55.6 146.0 61.0C148.9 64.3 151.6 67.0 152.1 67.0C152.6 67.0 154.9 65.5 157.2 63.7C171.0 53.3 191.9 49.6 209.1 54.6C223.9 58.9 237.9 70.8 244.9 85.1C251.6 98.7 252.0 102.0 252.0 148.2L252.0 189.0L235.0 189.0L218.0 189.0L218.0 148.7C218.0 115.1 217.7 107.6 216.5 103.9C213.0 93.6 203.5 87.0 192.3 87.0C188.8 87.0 184.4 87.6 182.6 88.4C177.6 90.5 171.5 96.4 168.8 101.8C166.5 106.5 166.5 106.8 166.2 147.8L165.9 189.0L149.4 189.0L133.0 189.0L133.0 122.0ZM407.0 95.5L407.0 2.0L424.0 2.0L441.0 2.0L441.0 31.3L441.0 60.6L448.1 57.1C454.5 53.9 456.3 53.5 464.9 53.2C476.3 52.7 484.3 54.5 494.0 59.6C507.1 66.4 517.5 78.5 522.8 93.0L525.5 100.5L525.8 144.8L526.1 189.0L509.0 189.0L492.0 189.0L492.0 147.6L492.0 106.2L489.2 100.9C479.5 82.3 453.2 82.3 443.8 101.0L441.0 106.5L441.0 147.8L441.0 189.0L424.0 189.0L407.0 189.0L407.0 95.5ZM773.8 153.5C795.1 141.9 799.3 111.2 781.8 94.3C771.7 84.5 757.2 82.1 745.3 88.0C717.4 102.0 719.0 144.5 747.7 155.5C750.2 156.5 754.4 156.9 760.0 156.7C767.2 156.4 769.3 155.9 773.8 153.5Z"/><path fill="#FFFFFF" fill-rule="evenodd" d="M853.5 187.1C845.1 183.2 840.0 175.1 840.0 165.5C840.0 155.6 845.1 147.9 854.2 144.0C865.2 139.3 877.7 144.1 883.8 155.4C886.3 160.1 886.1 171.3 883.3 176.6C877.6 187.3 864.2 192.0 853.5 187.1ZM321.8 184.9C306.8 183.2 295.1 177.3 283.5 165.6C274.6 156.7 269.5 147.7 266.5 136.0C264.0 126.3 264.8 107.8 268.2 98.8C271.9 89.0 276.6 81.7 284.2 74.0C299.2 59.0 321.2 52.3 342.0 56.4C365.7 61.1 384.5 78.0 392.1 101.5C395.4 111.6 395.5 128.4 392.2 139.0C382.8 169.4 353.4 188.5 321.8 184.9ZM325.3 156.8C326.5 156.2 334.8 148.7 343.7 140.2C361.1 123.6 362.6 121.3 360.0 115.1C359.4 113.5 356.3 110.1 353.2 107.4C323.4 81.6 325.2 83.0 321.1 83.0C318.0 83.0 316.7 83.6 314.6 86.1C309.2 92.5 311.0 95.7 327.9 110.0C333.4 114.7 337.9 118.8 337.9 119.1C338.0 119.5 332.7 124.8 326.2 131.0C319.8 137.2 314.0 143.2 313.3 144.4C311.2 148.0 311.8 151.9 314.9 155.1C318.0 158.2 321.6 158.8 325.3 156.8Z"/></svg></div>
+      <div class="chip">Тренажер послідовностей</div>
+      <h1>Радянська Україна <span style="white-space:nowrap">1921–1938</span></h1>
+      <p class="desc">НЕП, українізація, індустріалізація, колективізація, Голодомор і Великий терор. Розставляй події по порядку, як у завданнях НМТ, а підказки й шпаргалка допоможуть запам’ятати дати.</p>
+      <button class="start" data-go="train">Тренуватися з підказками</button>
+      <button class="ghostw" data-go="test">Тест: 10 послідовностей</button>
+      <button class="ghostw" data-go="pairs">Що було раніше?</button>
+      <button class="ghostw" data-go="cheat">Шпаргалка з датами</button>
+      <div class="rec" id="rec"></div>
+    </div>
+    <div class="pers">
+      <div class="per"><div class="y">1921<br>1928</div><div><b>НЕП і українізація</b><small>утворення СРСР, коренізація, УАПЦ</small></div></div>
+      <div class="per"><div class="y">1928<br>1933</div><div><b>Великий перелом</b><small>п’ятирічки, колективізація, Голодомор</small></div></div>
+      <div class="per"><div class="y">1934<br>1938</div><div><b>Великий терор</b><small>Київ — столиця, Конституції, Сандармох</small></div></div>
+      <ul class="rules">
+        <li><span>1</span>Натискай на події в тому порядку, в якому вони відбулися: 1 — найраніша.</li>
+        <li><span>2</span>Помилився з вибором — натисни на подію ще раз, і номер зникне.</li>
+        <li><span>3</span>«Підказка» показує період кожної події. Після перевірки побачиш точні дати.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TRAIN -->
+<section id="train" class="hidden">
+  <div class="top"><button class="back" data-go="home">← Назад</button><div class="pts"><span id="trScore">0</span> <small>правильно з</small> <span id="trTotal">0</span></div></div>
+  <h2 class="t">Тренування</h2>
+  <p class="note">Обери період або тренуйся на всіх темах одразу.</p>
+  <div class="seg" id="trSeg" role="group" aria-label="Період">
+    <button aria-pressed="true" data-p="0">Усі теми</button>
+    <button aria-pressed="false" data-p="1">1921–1928</button>
+    <button aria-pressed="false" data-p="2">1928–1933</button>
+    <button aria-pressed="false" data-p="3">1934–1938</button>
+  </div>
+  <div class="panel" id="trBox"></div>
+</section>
+
+<!-- TEST -->
+<section id="test" class="hidden">
+  <div class="top"><button class="back" data-go="home">← Назад</button><div class="pts"><span id="teScore">0</span> <small>/ 10</small></div></div>
+  <div id="teGame">
+    <div class="bar"><div id="teBar" style="width:0"></div></div>
+    <div class="panel" id="teBox"></div>
+  </div>
+  <div id="teEnd" class="hidden">
+    <div class="panel">
+      <div style="font-weight:700;color:var(--text)">Твій результат</div>
+      <div class="big" id="teBig"></div>
+      <p id="teMsg" style="font-weight:700;margin:6px 0 0"></p>
+      <div class="review" id="teReview"></div>
+      <div class="acts"><button class="btn ghost" data-go="cheat">Шпаргалка</button><button class="btn" id="teAgain">Ще раз</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIRS -->
+<section id="pairs" class="hidden">
+  <div class="top"><button class="back" data-go="home">← Назад</button><div class="pts">🔥 <span id="paStreak">0</span> <small>поспіль · рекорд</small> <span id="paBest">0</span></div></div>
+  <h2 class="t">Що було раніше?</h2>
+  <p class="note">Натисни на подію, яка сталася раніше.</p>
+  <div class="pair" id="paBox"></div>
+  <div class="fb" id="paFb" aria-live="polite"></div>
+  <button class="btn hidden" id="paNext">Далі</button>
+</section>
+
+<!-- CHEAT -->
+<section id="cheat" class="hidden">
+  <div class="top"><button class="back" data-go="home">← Назад</button><button class="pts" data-go="train" style="border-color:var(--primary);color:var(--primary)">До тренування →</button></div>
+  <h2 class="t">Шпаргалка з датами</h2>
+  <p class="note">Спершу визнач <b class="r">період</b> кожної події, потім порядок усередині періоду. Так розв’язується більшість завдань на послідовність.</p>
+  <div class="cgrid" id="cheatGrid"></div>
+  <div class="cm">
+    <div class="panel"><h3>Логіка епохи</h3>
+      <div class="chain"><span>НЕП 1921</span><i>→</i><span>СРСР 1922</span><i>→</i><span>українізація 1923</span><i>→</i><span>п’ятирічка 1928</span><i>→</i><span>«великий перелом» 1929</span><i>→</i><span>колективізація 1930</span><i>→</i><span>Голодомор 1932–1933</span><i>→</i><span>Київ — столиця 1934</span><i>→</i><span>Великий терор 1937–1938</span></div>
+      <div class="lf"><b>Лайфхак:</b> спершу «послаблення» (НЕП, українізація), потім «наступ» (згортання НЕПу, колективізація, голод), наприкінці — «терор». Якщо подія про м’якшу політику, вона майже завжди раніша.</div>
+    </div>
+    <div class="panel"><h3>Як не сплутати</h3>
+      <ul>
+        <li><b class="r">Конституція СРСР 1924</b> — після утворення СРСР; <b class="r">Конституція СРСР 1936</b> → наступного року <b class="r">Конституція УРСР 1937</b> (УСРР перейменовано на УРСР).</li>
+        <li><b class="r">ДніпроГЕС:</b> будівництво почали 1927, пустили 1932.</li>
+        <li><b class="r">Колективізація 1930:</b> січень — постанова про темпи, кінець січня — розкуркулення, березень — «Запаморочення від успіхів».</li>
+        <li><b class="r">1932:</b> серпень — «п’ять колосків», листопад — «чорні дошки», грудень — паспорти. <b class="r">1933:</b> січень — заборона виїзду селян.</li>
+        <li><b class="r">1933:</b> травень — Хвильовий, липень — Скрипник: кінець українізації.</li>
+        <li><b class="r">1934:</b> червень — Київ знову столиця, грудень — розстріл 28 діячів культури.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</div>
+
+<script>
+const P={1:"НЕП і українізація · 1921–1928",2:"Великий перелом · 1928–1933",3:"Великий терор · 1934–1938"};
+const M=["","січень","лютий","березень","квітень","травень","червень","липень","серпень","вересень","жовтень","листопад","грудень"];
+// y, m, p, text, date label
+const E=[
+ [1921,3,1,"Перехід до нової економічної політики (НЕП)","березень 1921"],
+ [1921,7,1,"Початок голоду 1921–1923 рр. на півдні України","літо 1921"],
+ [1921,10,1,"Створення Української автокефальної православної церкви (УАПЦ)","жовтень 1921"],
+ [1922,12,1,"Утворення СРСР","30 грудня 1922"],
+ [1923,4,1,"Проголошення курсу на коренізацію (українізацію)","квітень 1923"],
+ [1924,1,1,"Ухвалення першої Конституції СРСР","січень 1924"],
+ [1924,3,1,"Повернення М. Грушевського в Україну","березень 1924"],
+ [1925,11,1,"Створення літературної організації ВАПЛІТЕ","листопад 1925"],
+ [1925,12,1,"Проголошення курсу на індустріалізацію (XIV з’їзд партії)","грудень 1925"],
+ [1927,3,1,"Початок будівництва ДніпроГЕСу","березень 1927"],
+ [1928,9,1,"Затвердження «харківського» (скрипниківського) правопису","вересень 1928"],
+ [1928,5,2,"Судовий процес у «Шахтинській справі»","травень–липень 1928"],
+ [1928,10,2,"Початок першої п’ятирічки","жовтень 1928"],
+ [1929,11,2,"Стаття Й. Сталіна «Рік великого перелому»","листопад 1929"],
+ [1930,1,2,"Постанова про темпи суцільної колективізації","5 січня 1930"],
+ [1930,2,2,"Початок «ліквідації куркульства як класу» (розкуркулення)","кінець січня – лютий 1930"],
+ [1930,3,2,"Стаття Й. Сталіна «Запаморочення від успіхів»","2 березня 1930"],
+ [1930,4,2,"Показовий процес «Спілки визволення України» (СВУ)","березень–квітень 1930"],
+ [1931,3,2,"Арешт М. Грушевського у справі «Українського національного центру»","березень 1931"],
+ [1931,10,2,"Пуск Харківського тракторного заводу","жовтень 1931"],
+ [1932,8,2,"Закон «про п’ять колосків»","7 серпня 1932"],
+ [1932,10,2,"Урочисте відкриття ДніпроГЕСу","жовтень 1932"],
+ [1932,11,2,"Запровадження «чорних дошок» для сіл","листопад 1932"],
+ [1932,12,2,"Запровадження паспортної системи","грудень 1932"],
+ [1933,1,2,"Директива про заборону виїзду селян з УСРР","22 січня 1933"],
+ [1933,5,2,"Самогубство М. Хвильового","травень 1933"],
+ [1933,7,2,"Самогубство М. Скрипника, кінець українізації","липень 1933"],
+ [1934,6,3,"Перенесення столиці УСРР з Харкова до Києва","червень 1934"],
+ [1934,12,3,"Розстріл 28 діячів української культури в Києві","грудень 1934"],
+ [1935,8,3,"Початок стахановського руху","серпень 1935"],
+ [1936,12,3,"Ухвалення Конституції СРСР («сталінської»)","грудень 1936"],
+ [1937,1,3,"Ухвалення Конституції УРСР (УСРР перейменовано на УРСР)","січень 1937"],
+ [1937,7,3,"Початок масових операцій «Великого терору» (наказ НКВС № 00447)","липень 1937"],
+ [1937,10,3,"Розстріл в урочищі Сандармох (Соловецький етап)","жовтень–листопад 1937"],
+ [1938,4,3,"Обов’язкове вивчення російської мови в школах","квітень 1938"]
+].map(([y,m,p,t,d],i)=>({i,y,m,p,t,d,k:y*12+m}));
+const L="АБВГ";
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+// pick 4 events; period 0 = all (distinct years), otherwise inside period (distinct months, at least 1 month apart)
+let lastSets=[];
+function pick(p){
+  for(let t=0;t<200;t++){
+    const pool=shuffle(p?E.filter(e=>e.p===p):E);const out=[];
+    for(const e of pool){
+      if(out.length===4)break;
+      if(p? out.some(o=>Math.abs(o.k-e.k)<1): out.some(o=>o.y===e.y))continue;
+      out.push(e)
+    }
+    if(out.length<4)continue;
+    const sig=out.map(e=>e.i).sort().join();
+    if(lastSets.includes(sig)&&t<150)continue;
+    lastSets=[sig,...lastSets].slice(0,12);return out
+  }
+}
+function setHTML(evs,{hint=false}={}){
+  return evs.map((e,j)=>`<button class="ev" data-j="${j}"><span class="l">${L[j]}</span><span class="tx">${e.t}<span class="hint c${e.p} ${hint?"":"hidden"}">${P[e.p]}</span><span class="dt hidden"></span></span><span class="n" aria-hidden="true"></span></button>`).join("")
+}
+// generic sequence board
+function board(box,evs,opts){
+  const order=[];// order[pos]=j
+  box.innerHTML=`<span class="tag">${opts.tag}</span><p class="qh">Установіть послідовність подій</p><p class="qs">Натискай від найранішої до найпізнішої</p><div class="evs">${setHTML(evs)}</div>
+  ${opts.hint?'<button class="btn ghost" data-a="hint">💡 Підказка: показати періоди</button>':""}
+  <button class="btn" data-a="check" disabled>Перевірити</button><div class="out"></div>`;
+  const btns=[...box.querySelectorAll(".ev")],chk=box.querySelector('[data-a=check]');
+  const paint=()=>{btns.forEach((b,j)=>{const pos=order.indexOf(j);b.classList.toggle("on",pos>=0);b.querySelector(".n").textContent=pos>=0?pos+1:"";b.setAttribute("aria-label",`${L[j]}. ${evs[j].t}${pos>=0?`, позиція ${pos+1}`:""}`)});chk.disabled=order.filter(x=>x!=null).length<4};
+  btns.forEach((b,j)=>b.onclick=()=>{const pos=order.indexOf(j);if(pos>=0)order[pos]=null;else{const f=order.findIndex(x=>x==null);if(f>=0)order[f]=j;else if(order.length<4)order.push(j)}paint()});
+  const h=box.querySelector('[data-a=hint]');if(h)h.onclick=()=>{box.querySelectorAll(".hint").forEach(x=>x.classList.remove("hidden"));h.disabled=true;opts.onHint&&opts.onHint()};
+  chk.onclick=()=>{
+    const right=evs.map((e,j)=>j).sort((a,b)=>evs[a].k-evs[b].k);
+    let ok=0;btns.forEach((b,j)=>{const pos=order.indexOf(j),rp=right.indexOf(j);b.disabled=true;b.classList.remove("on");b.classList.add(pos===rp?"good":"wrong");if(pos===rp)ok++;
+      b.querySelector(".n").textContent=rp+1;const dt=b.querySelector(".dt");dt.textContent=evs[j].d;dt.className=`dt c${evs[j].p}`;b.querySelector(".hint").classList.remove("hidden")});
+    const all=ok===4;
+    box.querySelector('.out').innerHTML=`<div class="res ${all?"ok":"bad"}">${all?"✅ Усе правильно!":`❌ На своєму місці ${ok} з 4.`} Правильна відповідь: <span class="ans">${right.map(j=>L[j]).join(" → ")}</span><ol>${right.map(j=>`<li>${evs[j].t} — <b class="c${evs[j].p}">${evs[j].d}</b></li>`).join("")}</ol></div>${tipFor(evs)}`;
+    if(h)h.remove();chk.remove();
+    opts.onDone(all,ok,right);
+  };
+  paint();
+}
+function tipFor(evs){
+  const ps=[...new Set(evs.map(e=>e.p))];
+  if(ps.length>1)return `<div class="lf"><b>Лайфхак:</b> тут події з різних періодів. Спершу розклади їх за періодами (НЕП → великий перелом → терор), а потім усередині періоду.</div>`;
+  return `<div class="lf"><b>Лайфхак:</b> усі події з одного періоду, тож тут потрібні місяці. Повтори «Як не сплутати» у шпаргалці.</div>`;
+}
+
+// TRAIN
+let trP=0,trS=0,trT=0;
+$("trSeg").onclick=e=>{const b=e.target.closest("button");if(!b)return;trP=+b.dataset.p;[...$("trSeg").children].forEach(x=>x.setAttribute("aria-pressed",x===b));trainNext()};
+function trainNext(){
+  const evs=pick(trP);
+  board($("trBox"),evs,{tag:trP?P[trP]:"Усі теми",hint:true,onDone:(all)=>{trT++;if(all)trS++;$("trScore").textContent=trS;$("trTotal").textContent=trT;
+    const n=document.createElement("button");n.className="btn";n.textContent="Наступна послідовність";n.onclick=()=>{trainNext();window.scrollTo({top:0,behavior:"smooth"})};$("trBox").appendChild(n);n.focus()}});
+}
+
+// TEST
+let teI=0,teS=0,teSets=[],teWrong=[];
+function testStart(){teI=0;teS=0;teWrong=[];teSets=[0,1,2,3,0,0,1,2,3,0].map(p=>pick(p));$("teGame").classList.remove("hidden");$("teEnd").classList.add("hidden");testShow()}
+function testShow(){
+  $("teScore").textContent=teS;$("teBar").style.width=(teI/10*100)+"%";
+  const evs=teSets[teI];
+  board($("teBox"),evs,{tag:`Завдання ${teI+1} з 10`,hint:false,onDone:(all,ok,right)=>{if(all)teS++;else teWrong.push({evs,right});$("teScore").textContent=teS;$("teBar").style.width=((teI+1)/10*100)+"%";
+    const n=document.createElement("button");n.className="btn";n.textContent=teI<9?"Далі":"Результат";n.onclick=()=>{teI++;if(teI<10){testShow();window.scrollTo({top:0,behavior:"smooth"})}else testEnd()};$("teBox").appendChild(n);n.focus()}});
+}
+function testEnd(){
+  $("teGame").classList.add("hidden");$("teEnd").classList.remove("hidden");
+  $("teBig").innerHTML=`${teS}<small> / 10</small>`;
+  $("teMsg").textContent=teS>=9?"Чудово! Послідовності ти тримаєш упевнено.":teS>=6?"Добре! Повтори кілька дат нижче — і буде ідеально.":"Варто повторити дати: зазирни в шпаргалку і пройди тест ще раз. Завдання щоразу нові.";
+  $("teReview").innerHTML=teWrong.length?`<div style="font-weight:800">Запам’ятай</div>`+teWrong.map(w=>`<div class="panel"><ol style="margin:0;padding-left:20px">${w.right.map(j=>`<li>${w.evs[j].t} — <b class="c${w.evs[j].p}">${w.evs[j].d}</b></li>`).join("")}</ol></div>`).join(""):"";
+  const best=store.get("srsr-seq-best",null);if(best==null||teS>best)store.set("srsr-seq-best",teS);renderRec();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("teAgain").onclick=()=>{testStart();window.scrollTo({top:0,behavior:"smooth"})};
+
+// PAIRS
+let paStreak=0,paBest=store.get("srsr-pairs-best",0);
+function pairNext(){
+  let a,b;do{[a,b]=shuffle(E).slice(0,2)}while(Math.abs(a.k-b.k)<2);
+  $("paFb").textContent="";$("paFb").className="fb";$("paNext").classList.add("hidden");
+  $("paBox").innerHTML=[a,b].map(e=>`<button class="pc" data-i="${e.i}"><span>${e.t}</span><span class="dt hidden c${e.p}">${e.d}</span></button>`).join("");
+  const early=a.k<b.k?a:b;
+  $("paBox").querySelectorAll(".pc").forEach(btn=>btn.onclick=()=>{
+    const ok=+btn.dataset.i===early.i;
+    $("paBox").querySelectorAll(".pc").forEach(x=>{x.disabled=true;x.querySelector(".dt").classList.remove("hidden");x.classList.add(+x.dataset.i===early.i?"good":"wrong")});
+    if(ok){paStreak++;if(paStreak>paBest){paBest=paStreak;store.set("srsr-pairs-best",paBest)}}else paStreak=0;
+    $("paStreak").textContent=paStreak;$("paBest").textContent=paBest;
+    $("paFb").textContent=ok?"✅ Правильно!":"❌ Раніше було: "+early.t.charAt(0).toLowerCase()+early.t.slice(1)+" ("+early.d+")";
+    $("paFb").className="fb "+(ok?"ok":"bad");$("paNext").classList.remove("hidden");$("paNext").focus();
+  });
+}
+$("paNext").onclick=pairNext;
+
+// CHEAT
+$("cheatGrid").innerHTML=[1,2,3].map(p=>`<div class="pcard"><header class="h${p}c"><small>${P[p].split(" · ")[1]}</small><b>${P[p].split(" · ")[0]}</b></header><ul class="tl">${E.filter(e=>e.p===p).sort((a,b)=>a.k-b.k).map(e=>`<li><span class="d">${e.d}</span><span>${e.t}</span></li>`).join("")}</ul></div>`).join("");
+
+// NAV
+function renderRec(){const b=store.get("srsr-seq-best",null);$("rec").textContent=b==null?"":`⭐ Найкращий результат тесту: ${b} з 10`}
+function go(id){
+  ["home","train","test","pairs","cheat"].forEach(s=>$(s).classList.toggle("hidden",s!==id));
+  $("app").classList.toggle("wide",id==="home"||id==="cheat");
+  if(id==="train")trainNext();if(id==="test")testStart();if(id==="pairs"){$("paStreak").textContent=paStreak;$("paBest").textContent=paBest;pairNext()}
+  if(id==="home")renderRec();
+  window.scrollTo({top:0});
+}
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g)go(g.dataset.go)});
+renderRec();
+</script>
+</body>
+</html>
